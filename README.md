@@ -1,16 +1,19 @@
-## Hi there 👋
+Independent researcher behind Rhythm Theory (RT).
 
-<!--
-**Bo-Fremling/Bo-Fremling** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+RT is an ontology-first physics framework built around discrete rhythm (TickPulse), geometry (PP), and a readout boundary (RP).
 
-Here are some ideas to get you started:
+Main public release:
+- [rhythm-theory-release](https://github.com/Bo-Fremling/rhythm-theory-release)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Start here:
+- [Release branch](https://github.com/Bo-Fremling/rhythm-theory-release/tree/Release)
+
+Verification:
+- Linux / Ubuntu: `bash verify_all.sh`
+- Windows: `python verify/verify_all.py`
+
+Focus:
+- public release
+- deterministic verification
+- Core vs Compare separation
+- auditability and negative controls
